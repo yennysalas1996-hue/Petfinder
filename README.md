@@ -102,7 +102,13 @@ adoptante (1) ────< solicitud_adopcion >──── (1) mascota
 
 ### 4.3 Configurar la conexión
 
-Edite `src/main/resources/db.properties`:
+Copie el archivo de ejemplo y ajuste sus datos locales:
+
+```bash
+copy src\main\resources\db.properties.example src\main\resources\db.properties
+```
+
+Luego edite `src/main/resources/db.properties`:
 
 ```properties
 db.driver=com.mysql.cj.jdbc.Driver
@@ -110,6 +116,9 @@ db.url=jdbc:mysql://localhost:3306/petfinder_db?useSSL=false&allowPublicKeyRetri
 db.usuario=root
 db.clave=SU_CONTRASENA
 ```
+
+> `db.properties` está excluido en `.gitignore` para no publicar credenciales.
+> Solo se versiona `db.properties.example`.
 
 También es posible sobrescribir las credenciales con las variables de entorno
 `PET_DB_USUARIO` y `PET_DB_CLAVE` sin modificar el archivo.

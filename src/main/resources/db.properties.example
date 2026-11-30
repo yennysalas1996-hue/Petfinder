@@ -1,0 +1,19 @@
+# =====================================================================
+# EJEMPLO de configuracion de conexion JDBC - Petfinder
+# =====================================================================
+# Copie este archivo como db.properties en la misma carpeta y ajuste
+# los valores de su instalacion local de MySQL:
+#
+#     src/main/resources/db.properties.example  ->  db.properties
+#
+# El archivo db.properties esta excluido del control de versiones para
+# no publicar credenciales en el repositorio.
+#
+# Tambien puede usar las variables de entorno PET_DB_USUARIO y
+# PET_DB_CLAVE, que tienen prioridad sobre estos valores.
+# =====================================================================
+
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/petfinder_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8
+db.usuario=root
+db.clave=
