@@ -1,0 +1,38 @@
+# Build output
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+!lib/*.jar
+
+# NetBeans
+nbproject/private/
+nbproject/build-impl.xml
+nbproject/genfiles.properties
+nbbuild/
+dist/
+build.xml
+.nb-gradle/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local config / secrets
+*.env
+.env
+application-local.properties
