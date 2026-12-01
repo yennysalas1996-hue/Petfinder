@@ -90,7 +90,18 @@ mysql -u root -p < database/petfinder_db.sql
 El script crea la base de datos `petfinder_db`, las tablas `mascota`, `adoptante` y
 `solicitud_adopcion`, sus llaves foráneas y algunos datos de ejemplo.
 
-### 4.2 Modelo de datos
+### 4.2 Usuario de la aplicación
+
+Se recomienda no usar `root`. El script incluye al final, como comentario, la creación
+de un usuario con permisos solo sobre `petfinder_db`:
+
+```sql
+CREATE USER 'petfinder_app'@'localhost' IDENTIFIED BY 'Petfinder2026*';
+GRANT SELECT, INSERT, UPDATE, DELETE ON petfinder_db.* TO 'petfinder_app'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+### 4.3 Modelo de datos
 
 ```
 adoptante (1) ────< solicitud_adopcion >──── (1) mascota
@@ -100,7 +111,7 @@ adoptante (1) ────< solicitud_adopcion >──── (1) mascota
 - `mascota`: nombre, especie, raza, edad en meses, sexo, estado y fecha de ingreso.
 - `solicitud_adopcion`: mascota, adoptante, fecha, estado y observaciones.
 
-### 4.3 Configurar la conexión
+### 4.4 Configurar la conexión
 
 Copie el archivo de ejemplo y ajuste sus datos locales:
 

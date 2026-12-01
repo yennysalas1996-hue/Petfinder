@@ -118,7 +118,9 @@ Buenas prácticas adicionales:
 | Prueba | Tipo | Resultado |
 |---|---|---|
 | `MascotaTest` (3 casos) | Unitaria | Aprobada |
-| `MascotaDAOTest` (CRUD completo) | Integración con MySQL | Se ejecuta cuando la base de datos está disponible |
+| `MascotaDAOTest` | Integración — CRUD de mascotas | Aprobada |
+| `AdoptanteDAOTest` | Integración — CRUD de adoptantes | Aprobada |
+| `SolicitudAdopcionDAOTest` | Integración — CRUD de solicitudes | Aprobada |
 
 Ejecución:
 
@@ -126,10 +128,11 @@ Ejecución:
 mvn test
 ```
 
-Salida esperada de las pruebas unitarias:
+Resultado obtenido:
 
 ```
-Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+BUILD SUCCESS
 ```
 
 ---
